@@ -29,6 +29,7 @@
 | Perplexity | AI 搜索、整理信息、查看引用来源 | https://www.perplexity.ai/ |
 | NotebookLM | 基于上传资料进行总结和问答 | https://notebooklm.google.com/ |
 | Elicit | 学术研究与论文资料整理 | https://elicit.com/ |
+| JournalCompass | 中英双语期刊检索与 AI 选刊助手，覆盖 43,499 本期刊，提供 CAS 分区、影响因子、审稿周期与 APC 信息 | https://journalcompass.com/ |
 
 ## AI 写作与办公
 
